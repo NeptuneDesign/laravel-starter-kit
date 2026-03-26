@@ -1,0 +1,24 @@
+{
+    "tabWidth": 4,
+    "printWidth": 160,
+    "phpVersion": "8.4",
+    "singleQuote": true,
+    "plugins": ["@prettier/plugin-php", "@shufo/prettier-plugin-blade"],
+    "overrides": [
+        {
+            "files": ["*.blade.php"],
+            "options": {
+                "parser": "blade",
+                "tabWidth": 4,
+                "printWidth": 256,
+                "wrapAttributes": "force-expand-multiline",
+                "wrapAttributesMinAttrs": 2,
+                "sortTailwindcssClasses": true,
+                "endWithNewLine": true,
+                "sortHtmlAttributes": "alphabetical",
+                "indentInnerHtml": true,
+                "extraLiners": ""
+            }
+        }
+    ]
+}
